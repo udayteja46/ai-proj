@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "api/*.js", "use": "@vercel/node" }
+  ],
+  "routes": [
+    { "src": "/api/groq", "dest": "/api/groq.js" },
+    { "src": "/api/mistral", "dest": "/api/mistral.js" },
+    { "src": "/api/.*", "dest": "/api/index.js" }
+  ]
+}
